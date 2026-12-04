@@ -32,7 +32,7 @@ O primeiro par foi sorteado com `crypto.randomInt(2)` em 4 de dezembro de 2026. 
 | 02 | ChatGPT Free 02 | Claude Free 02 |
 | 03 | Claude Free 03 | ChatGPT Free 03 |
 
-Antes da coleta real, confirme os dois planos gratuitos nas respectivas interfaces e teste a aceitação de PDF em conversas separadas com um PDF neutro de uma página, sem conteúdo da rodada. Registre operador, janela de coleta, configurações de conta, interface e região no [pré-registro](../templates/registro.md). Na primeira sessão real, anexe o PDF congelado e envie `submissao.txt` integralmente. Guarde o resultado bruto no diretório da sessão, começando em `study/runs/claude-free/01/response.txt`. Aplique as regras de correção e contingência do protocolo.
+Antes da coleta real, confirme os dois planos gratuitos nas respectivas interfaces e teste a aceitação de PDF em conversas separadas com o [PDF neutro](preteste.pdf), sem conteúdo da rodada. Envie a mesma instrução nas duas conversas: “Descreva a forma geométrica e sua cor. Leia o código no canto inferior direito. Responda em uma linha.” O resultado esperado é triângulo verde e código Z4M7. Registre se a interface aceitou o anexo, se identificou o conteúdo e qual plano estava ativo. Registre operador, janela de coleta, configurações de conta, interface e região no [pré-registro](../templates/registro.md). Na primeira sessão real, anexe o PDF congelado e envie `submissao.txt` integralmente. Guarde o resultado bruto no diretório da sessão, começando em `study/runs/claude-free/01/response.txt`. Aplique as regras de correção e contingência do protocolo.
 
 O pré-teste nas interfaces Free e a coleta ainda estão pendentes.
 
