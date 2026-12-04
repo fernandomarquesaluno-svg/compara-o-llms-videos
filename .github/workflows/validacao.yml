@@ -1,0 +1,33 @@
+name: Validação da infraestrutura
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - name: Instalar FFmpeg e a fonte
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-dejavu-core
+      - name: Instalar dependências JavaScript
+        run: npm run setup
+      - name: Validar tipos e testes automatizados
+        run: npm run check
+      - name: Instalar navegador do Remotion
+        run: npm run setup:browser
+      - name: Renderizar e verificar clipes sintéticos
+        run: npm run test:render

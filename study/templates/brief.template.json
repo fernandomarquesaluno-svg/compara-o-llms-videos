@@ -1,0 +1,8 @@
+{
+  "visuals": [
+    {"id": "id-do-recurso", "file": "recurso.png", "alt": "<descrição>", "credit": "<crédito/licença>"}
+  ],
+  "cues": [
+    {"startFrame": 0, "endFrame": 3600, "title": "<título do slide>", "caption": "<trecho da narração>", "visualId": "id-do-recurso"}
+  ]
+}

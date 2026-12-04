@@ -1,0 +1,8 @@
+condicao,execucao,bloco,ordem_no_bloco,inicio_iso8601,fim_iso8601,plano,modelo_inicial_visivel,modelo_final_visivel,modo_interface,regiao,configuracao_contexto,commit_infra,pacote_sha256,submissao_sha256,referencia_visual_sha256,status,quota_ou_falha,tempo_resposta_s,tempo_manual_s,tempo_render_s,tempo_espera_quota_s,intervencoes_n,valido_primeira_tentativa,valido_final,largura,altura,fps,quadros,duracao_s,sha256_mp4,evidencias,observacoes
+chatgpt-free,01,01,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+chatgpt-free,02,02,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+chatgpt-free,03,03,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+claude-free,01,01,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+claude-free,02,02,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+claude-free,03,03,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+baseline,01,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
