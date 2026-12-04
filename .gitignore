@@ -1,0 +1,11 @@
+node_modules/
+out/
+study/materials/brief.json
+study/materials/script.md
+study/materials/delivery.json
+study/materials/lock.json
+study/materials/assets/*
+!study/materials/assets/.gitkeep
+study/runs/*/*/*
+!study/runs/*/*/.gitkeep
+study/private/
